@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nike. Just Do It. 나이키 공식 온라인스토어. 최신 스포츠 트렌드와 혁신적인 제품을 만나보세요.">
+  <title>Nike. Just Do It. 나이키 코리아</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Utility Bar -->
+  <div class="utility-bar">
+    <div class="utility-bar__left">
+      <a href="#">
+        <svg viewBox="0 0 26 12" width="26" height="12">
+          <path d="M13 12c-3.3 0-6-2.7-6-6s2.7-6 6-6c1.7 0 3.2.7 4.2 1.8L13 6l4.2 4.2C16.2 11.3 14.7 12 13 12zM7.8 1.8C6.8.7 5.3 0 3.6 0 1.6 0 0 1.6 0 3.6v4.8C0 10.4 1.6 12 3.6 12c1.7 0 3.2-.7 4.2-1.8L13 6 7.8 1.8z" fill="#111"/>
+        </svg>
+      </a>
+      <a href="#">
+        <svg viewBox="0 0 39 14" width="39" height="14">
+          <path d="M10.8 0L8 5.5 5.2 0H0l5 9.5V14h6V9.5L16 0h-5.2zm8.7 0v14h5V0h-5zm12.8 3.7c0-1-.8-1.7-1.7-1.7h-2.1v3.4h2.1c.9 0 1.7-.8 1.7-1.7zM24.5 0v14h5V8.5h.3L33 14h6l-4.5-6c2-1 3.3-3 3.3-5.3C37.8 1.2 36.6 0 35 0H24.5z" fill="#111"/>
+        </svg>
+      </a>
+    </div>
+    <div class="utility-bar__right">
+      <a href="#">매장 찾기</a>
+      <span class="divider">|</span>
+      <a href="#">고객센터</a>
+      <span class="divider">|</span>
+      <a href="#">가입하기</a>
+      <span class="divider">|</span>
+      <a href="#">로그인</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <!-- Logo -->
+      <a href="#" class="header__logo">
+        <svg viewBox="0 0 69 32" width="69" height="32">
+          <path d="M68.56 4.05C53.76 12.52 37.1 19.82 29.2 23.42c-7.9 3.6-14.38 4.42-18.9 2.27-3.42-1.63-5.26-4.88-5.42-8.97l-.04-.7C4.67 10.2 9.88 5.14 18.54 2.04 11.07 4.56 5.5 8.62 3.45 13.6c-.72 1.73-.96 3.5-.78 5.15.55 5.14 5.04 7.76 10.28 6.42 2.6-.66 5.74-2.05 9.46-4.18C32.1 15.47 50.88 6.13 68.56 4.05z" fill="#111"/>
+        </svg>
+      </a>
+
+      <!-- Nav -->
+      <nav class="header__nav" id="mainNav">
+        <a href="#" class="header__nav-link">New</a>
+        <a href="#" class="header__nav-link">Men</a>
+        <a href="#" class="header__nav-link">Women</a>
+        <a href="#" class="header__nav-link">Kids</a>
+        <a href="#" class="header__nav-link">Jordan</a>
+        <a href="#" class="header__nav-link">Sport</a>
+        <a href="#" class="header__nav-link">Sale</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header__actions">
+        <div class="header__search">
+          <span class="header__search-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+            </svg>
+          </span>
+          <input type="text" class="header__search-input" placeholder="검색" id="searchInput">
+        </div>
+
+        <button class="header__action-btn" aria-label="위시리스트">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+
+        <button class="header__action-btn header__action-btn--cart" aria-label="장바구니">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-badge">0</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" aria-label="메뉴">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav__overlay"></div>
+  <nav class="mobile-nav">
+    <button class="mobile-nav__close" aria-label="닫기">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <ul class="mobile-nav__list">
+      <li><a href="#" class="mobile-nav__link">New</a></li>
+      <li><a href="#" class="mobile-nav__link">Men</a></li>
+      <li><a href="#" class="mobile-nav__link">Women</a></li>
+      <li><a href="#" class="mobile-nav__link">Kids</a></li>
+      <li><a href="#" class="mobile-nav__link">Jordan</a></li>
+      <li><a href="#" class="mobile-nav__link">Sport</a></li>
+      <li><a href="#" class="mobile-nav__link">Sale</a></li>
+    </ul>
+  </nav>
+
+  <!-- Promotion Bar -->
+  <div class="promo-bar" id="promoBar">
+    <p class="promo-bar__text">
+      신학기 따끈따끈한 신상 <a href="#" class="promo-bar__link">구매하기</a>
+    </p>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <img src="assets/img/hero-banner.png" alt="Nike Training Hero" class="hero__image">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__subtitle">NIKE FREE METCON 7</p>
+      <h1 class="hero__title">JUST DO IT.</h1>
+      <p class="hero__desc">당신의 한계를 뛰어넘을 준비가 되었나요. 나이키와 함께 새로운 가능성을 경험하세요.</p>
+      <div class="hero__actions">
+        <a href="#" class="btn btn--white">구매하기</a>
+        <a href="#" class="btn btn--white">자세히 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Now -->
+  <section class="section products fade-in" id="trendingSection">
+    <div class="section__header">
+      <h2 class="section__title">인기 상품</h2>
+      <div class="section__nav">
+        <button class="section__nav-btn section__nav-btn--prev" aria-label="이전">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+        <button class="section__nav-btn section__nav-btn--next" aria-label="다음">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="products__track" id="productsTrack">
+      <!-- Card 1 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes.png" alt="Nike Air Max Pulse" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+          <span class="product-card__tag">Just In</span>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__name">Nike Air Max Pulse</p>
+          <p class="product-card__category">남성 신발</p>
+          <p class="product-card__price">189,000 원</p>
+        </div>
+      </article>
+      <!-- Card 2 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes-2.png" alt="Nike Air Force 1 '07" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__name">Nike Air Force 1 '07</p>
+          <p class="product-card__category">남성 신발</p>
+          <p class="product-card__price">139,000 원</p>
+        </div>
+      </article>
+      <!-- Card 3 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes-3.png" alt="Nike Pegasus 41" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+          <span class="product-card__tag">Best Seller</span>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__status">Sold Fast</p>
+          <p class="product-card__name">Nike Pegasus 41</p>
+          <p class="product-card__category">남녀공용 러닝화</p>
+          <p class="product-card__price">169,000 원</p>
+        </div>
+      </article>
+      <!-- Card 4 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes.png" alt="Nike Dunk Low Retro" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__name">Nike Dunk Low Retro</p>
+          <p class="product-card__category">남성 신발</p>
+          <p class="product-card__price">129,000 원</p>
+        </div>
+      </article>
+      <!-- Card 5 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes-2.png" alt="Nike V2K Run" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+          <span class="product-card__tag">New</span>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__name">Nike V2K Run</p>
+          <p class="product-card__category">여성 신발</p>
+          <p class="product-card__price">149,000 원</p>
+        </div>
+      </article>
+      <!-- Card 6 -->
+      <article class="product-card">
+        <div class="product-card__image-wrap">
+          <img src="assets/img/product-shoes-3.png" alt="Nike Air Max 97" class="product-card__image">
+          <button class="product-card__wishlist" aria-label="위시리스트 추가">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+        </div>
+        <div class="product-card__info">
+          <p class="product-card__name">Nike Air Max 97</p>
+          <p class="product-card__category">남녀공용 신발</p>
+          <p class="product-card__price">199,000 원</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Don't Miss -->
+  <section class="section fade-in" id="featuredSection">
+    <div class="section__header">
+      <h2 class="section__title">Don't Miss</h2>
+    </div>
+    <div class="featured-grid">
+      <article class="featured-card">
+        <div class="featured-card__image-wrap">
+          <img src="assets/img/featured-lifestyle.png" alt="Nike Lifestyle" class="featured-card__image">
+        </div>
+        <div class="featured-card__content">
+          <p class="featured-card__label">Nike Sportswear</p>
+          <h3 class="featured-card__title">스트리트 스타일의 정석</h3>
+          <a href="#" class="btn btn--black">구매하기</a>
+        </div>
+      </article>
+      <article class="featured-card">
+        <div class="featured-card__image-wrap">
+          <img src="assets/img/featured-training.png" alt="Nike Training" class="featured-card__image">
+        </div>
+        <div class="featured-card__content">
+          <p class="featured-card__label">Nike Training</p>
+          <h3 class="featured-card__title">트레이닝의 새로운 기준</h3>
+          <a href="#" class="btn btn--black">구매하기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Category Links -->
+  <section class="section fade-in" id="categorySection" style="padding-bottom: 0;">
+    <div class="section__header">
+      <h2 class="section__title">카테고리</h2>
+    </div>
+  </section>
+  <div class="category-links fade-in">
+    <a href="#" class="category-links__item">Air Force 1</a>
+    <a href="#" class="category-links__item">Air Jordan 1</a>
+    <a href="#" class="category-links__item">Air Max</a>
+    <a href="#" class="category-links__item">Dunk</a>
+    <a href="#" class="category-links__item">Pegasus</a>
+    <a href="#" class="category-links__item">Blazer</a>
+    <a href="#" class="category-links__item">러닝</a>
+    <a href="#" class="category-links__item">축구</a>
+    <a href="#" class="category-links__item">농구</a>
+    <a href="#" class="category-links__item">트레이닝</a>
+    <a href="#" class="category-links__item">라이프스타일</a>
+    <a href="#" class="category-links__item">남성</a>
+    <a href="#" class="category-links__item">여성</a>
+    <a href="#" class="category-links__item">키즈</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__grid">
+      <div>
+        <h3 class="footer__col-title">안내</h3>
+        <ul class="footer__col-list">
+          <li><a href="#">멤버 가입</a></li>
+          <li><a href="#">매장 찾기</a></li>
+          <li><a href="#">나이키 저널</a></li>
+          <li><a href="#">나이키 앱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__col-title">고객센터</h3>
+        <ul class="footer__col-list">
+          <li><a href="#">주문 배송 조회</a></li>
+          <li><a href="#">반품 정책</a></li>
+          <li><a href="#">결제 방법</a></li>
+          <li><a href="#">문의하기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__col-title">회사 소개</h3>
+        <ul class="footer__col-list">
+          <li><a href="#">About Nike</a></li>
+          <li><a href="#">소식</a></li>
+          <li><a href="#">채용</a></li>
+          <li><a href="#">투자자</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer__divider">
+    <div class="footer__bottom">
+      <div class="footer__bottom-left">
+        <a href="#" class="footer__country">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          대한민국
+        </a>
+        <span class="footer__copyright">&copy; 2026 Nike, Inc. All Rights Reserved</span>
+      </div>
+      <div class="footer__bottom-links">
+        <a href="#">이용약관</a>
+        <a href="#" class="is-bold">개인정보처리방침</a>
+        <a href="#">사업자정보확인</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
